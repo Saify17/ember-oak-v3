@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ember & Oak — Oak-fired Texas BBQ & comfort food in Austin, TX. Order on WhatsApp, book a table, delivered hot in 30–45 minutes. Card, Apple Pay & cash."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23ea580c'/%3E%3Ctext x='50' y='72' font-size='58' text-anchor='middle' fill='%23ffffff' font-family='Georgia'%3EE%3C/text%3E%3C/svg%3E"
+    />
+    <title>Ember &amp; Oak — Texas BBQ in Austin | Order on WhatsApp</title>
+    <!-- Hero-load fix: the plate PNG lives in public/ at a stable URL, so it
+         can be preloaded and is already in flight at first paint. -->
+    <link rel="preload" as="image" href="hero-plate.png" fetchpriority="high" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
